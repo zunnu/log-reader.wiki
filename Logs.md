@@ -10,8 +10,8 @@
 
 * **Data Params**
 
-  `files = file names separated with coma (error.log,debug.log) See the files section`<br>
-  `types = log types that will be shown separated with coma (error,debug) See the types section`
+  `files = error.log,debug.log` File names to read separated with coma. See the [files section](https://github.com/zunnu/log-reader/wiki/Files)<br>
+  `types = error,debug` list of log types that will be shown separated with coma. See the [types section](https://github.com/zunnu/log-reader/wiki/Types)
 
 * **Response:**
 ```{
